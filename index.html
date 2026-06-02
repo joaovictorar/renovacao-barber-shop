@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Renovação Barber Shop | Almenara - MG</title>
+  
+  <meta name="description" content="Renovação Barber Shop em Almenara, MG. Cortes clássicos e modernos, ambiente premium e atendimento de excelência com Paulo Renovação e Eltin dos Cortes." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Renovação</a>
+
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#equipe">Equipe</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#depoimentos">Avaliações</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+
+    <a href="#" class="nav-cta js-calendly" data-service="geral">Agendar</a>
+
+    <div class="hamburger" id="menuBtn" aria-label="Abrir menu" role="button" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="closeMenu" aria-label="Fechar menu">✕</button>
+    <a href="#sobre" onclick="closeMobile()">Sobre</a>
+    <a href="#equipe" onclick="closeMobile()">Equipe</a>
+    <a href="#servicos" onclick="closeMobile()">Serviços</a>
+    <a href="#depoimentos" onclick="closeMobile()">Avaliações</a>
+    <a href="#contato" onclick="closeMobile()">Contato</a>
+    <a href="#" class="js-calendly" data-service="geral" style="color:var(--gold);" onclick="closeMobile()">Agendar Agora</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-line"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">Almenara, MG · Barber Shop</div>
+
+      <div class="hero-brand reveal">
+        <img src="assets/img/fachada-renovacao.png" alt="Logotipo e Fachada da Renovação Barber Shop">
+      </div>
+
+      <h1>Onde o<br>estilo<br>se <em>renova</em></h1>
+
+      <p class="hero-sub">
+        Cortes clássicos e modernos com Paulo Renovação e Eltin dos Cortes.
+        Sua melhor versão começa aqui.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#" class="btn-primary js-calendly" data-service="geral">
+          <span aria-hidden="true">📅</span>
+          Agendar Horário
+        </a>
+        <a href="#servicos" class="btn-secondary">Ver serviços →</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">5.0</div><div class="stat-label">Avaliação</div></div>
+        <div class="stat"><div class="stat-num">2</div><div class="stat-label">Barbeiros</div></div>
+        <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Estilo</div></div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Role para baixo</span>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-card">
+          <p class="about-quote">Paulo Sérgio se tornou um expert em cortes clássicos e modernos</p>
+          <p class="about-author">— Sérgio Gomes, cliente</p>
+        </div>
+      </div>
+
+      <div class="reveal" style="transition-delay:0.15s">
+        <p class="section-tag">Sobre nós</p>
+        <h2>Arte e <span>precisão</span> em cada corte</h2>
+
+        <p class="about-text">
+          A Renovação Barber Shop nasceu da paixão por transformar visual em expressão de identidade.
+          Localizada no coração de Almenara, MG, nossa barbearia une técnica, atendimento de qualidade
+          e um ambiente confortável para você sair renovado.
+        </p>
+
+        <div class="about-features">
+          <div class="feat">
+            <div class="feat-icon" aria-hidden="true">✦</div>
+            <div class="feat-text"><strong>Alta Qualidade</strong>Produtos e técnicas premium em cada atendimento.</div>
+          </div>
+
+          <div class="feat">
+            <div class="feat-icon" aria-hidden="true">✦</div>
+            <div class="feat-text"><strong>Ambiente Premium</strong>Local confortável para uma experiência completa.</div>
+          </div>
+
+          <div class="feat">
+            <div class="feat-icon" aria-hidden="true">✦</div>
+            <div class="feat-text"><strong>Cortes Modernos</strong>Do clássico ao contemporâneo com acabamento profissional.</div>
+          </div>
+
+          <div class="feat">
+            <div class="feat-icon" aria-hidden="true">✦</div>
+            <div class="feat-text"><strong>Atendimento VIP</strong>Você é recebido como merece: com atenção e excelência.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE -->
+  <section id="equipe">
+    <div class="team-header reveal">
+      <p class="section-tag">Nossa equipe</p>
+      <h2>Os profissionais da <span>Renovação</span></h2>
+      <p class="team-sub">
+        Escolha seu barbeiro, veja o Instagram e agende seu horário online.
+      </p>
+    </div>
+
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="team-avatar" aria-hidden="true">P</div>
+        <p class="team-role">Barbeiro</p>
+        <h3>Paulo Renovação</h3>
+        <p class="team-text">
+          Especialista em cortes clássicos, modernos, degradê e acabamento masculino.
+        </p>
+
+        <div class="team-actions">
+          <a href="https://www.instagram.com/paulorenovacao_/" target="_blank" rel="noopener noreferrer" class="team-link">Instagram</a>
+          <a href="#" class="team-schedule js-calendly" data-service="geral">Agendar</a>
+        </div>
+      </div>
+
+      <div class="team-card reveal" style="transition-delay:0.12s">
+        <div class="team-avatar" aria-hidden="true">E</div>
+        <p class="team-role">Barbeiro</p>
+        <h3>Eltin dos Cortes</h3>
+        <p class="team-text">
+          Atendimento profissional com foco em estilo, precisão e acabamento de qualidade.
+        </p>
+
+        <div class="team-actions">
+          <a href="https://www.instagram.com/eltin_dos_cortes/" target="_blank" rel="noopener noreferrer" class="team-link">Instagram</a>
+          <a href="#" class="team-schedule js-calendly" data-service="geral">Agendar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos">
+    <div class="services-header reveal">
+      <div>
+        <p class="section-tag">O que oferecemos</p>
+        <h2>Nossos <span>serviços</span></h2>
+      </div>
+
+      <a href="#" class="btn-primary js-calendly" data-service="geral" style="font-size:0.75rem;">Agendar agora →</a>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <div class="service-name">Corte Masculino</div>
+        <p class="service-desc">Corte personalizado para o seu estilo. Tesoura, máquina ou degradê.</p>
+        <div class="service-price">R$ 25 <span>/ corte</span></div>
+        <a href="#" class="service-cta js-calendly" data-service="corte">Agendar →</a>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:0.1s">
+        <div class="service-num">02</div>
+        <div class="service-name">Barba</div>
+        <p class="service-desc">Modelagem, aparagem ou barbear completo com acabamento profissional.</p>
+        <div class="service-price">R$ 20 <span>/ sessão</span></div>
+        <a href="#" class="service-cta js-calendly" data-service="barba">Agendar →</a>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:0.2s">
+        <div class="service-num">03</div>
+        <div class="service-name">Corte + Barba</div>
+        <p class="service-desc">O combo completo para renovar o visual com estilo.</p>
+        <div class="service-price">R$ 40 <span>/ combo</span></div>
+        <a href="#" class="service-cta js-calendly" data-service="combo">Agendar →</a>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:0.1s">
+        <div class="service-num">04</div>
+        <div class="service-name">Degradê</div>
+        <p class="service-desc">Fade preciso com acabamento impecável nas laterais.</p>
+        <div class="service-price">R$ 30 <span>/ corte</span></div>
+        <a href="#" class="service-cta js-calendly" data-service="degrade">Agendar →</a>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:0.2s">
+        <div class="service-num">05</div>
+        <div class="service-name">Pigmentação</div>
+        <p class="service-desc">Cobertura de falhas e uniformização da barba ou cabelo.</p>
+        <div class="service-price">R$ 35 <span>/ sessão</span></div>
+        <a href="#" class="service-cta js-calendly" data-service="pigmentacao">Agendar →</a>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:0.3s">
+        <div class="service-num">06</div>
+        <div class="service-name">Sobrancelha</div>
+        <p class="service-desc">Design e acabamento para sobrancelhas masculinas.</p>
+        <div class="service-price">R$ 10 <span>/ sessão</span></div>
+        <a href="#" class="service-cta js-calendly" data-service="sobrancelha">Agendar →</a>
+      </div>
+    </div>
+
+    <p style="text-align:center;font-size:0.78rem;color:var(--muted);margin-top:1.5rem;">
+      * Consulte preços e combos especiais pelo WhatsApp
+    </p>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos">
+    <div class="reviews-header reveal">
+      <p class="section-tag">O que dizem sobre nós</p>
+      <h2>Clientes <span>satisfeitos</span></h2>
+
+      <div class="rating-display">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span class="rating-num">5.0</span>
+        <span class="rating-count">avaliações no Google</span>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-stars" aria-hidden="true">★★★★★</div>
+        <p class="review-text">Barbearia de ótimo atendimento e qualidade sem igual nos cortes!</p>
+        <div class="review-author"><div class="avatar" aria-hidden="true">J</div><div><div class="author-name">Jhon C0sta</div><div class="author-date">há 6 meses</div></div></div>
+      </div>
+
+      <div class="review-card reveal" style="transition-delay:0.12s">
+        <div class="review-stars" aria-hidden="true">★★★★★</div>
+        <p class="review-text">Paulo Sérgio se tornou um expert em cortes clássicos e modernos. Recomendo muito!</p>
+        <div class="review-author"><div class="avatar" aria-hidden="true">S</div><div><div class="author-name">Sérgio Gomes</div><div class="author-date">há 1 ano</div></div></div>
+      </div>
+
+      <div class="review-card reveal" style="transition-delay:0.24s">
+        <div class="review-stars" aria-hidden="true">★★★★★</div>
+        <p class="review-text">Atendimento de primeira qualidade, fiquei muito satisfeito com o serviço!</p>
+        <div class="review-author"><div class="avatar" aria-hidden="true">M</div><div><div class="author-name">Maicon br06</div><div class="author-date">há 10 meses</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section id="agendar">
+    <p class="cta-title">Pronto para se <em style="font-style:italic">renovar?</em></p>
+    <p class="cta-sub">Agende online e garanta seu horário na Renovação Barber Shop</p>
+
+    <a href="#" class="btn-dark js-calendly" data-service="geral">
+      <span aria-hidden="true">📅</span>
+      Agendar Horário
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contato">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">Renovação</a>
+        <p>
+          Barbearia moderna no coração de Almenara, MG. Cortes precisos,
+          ambiente premium e atendimento que faz a diferença.
+        </p>
+
+        <div class="footer-social">
+          <a href="https://www.instagram.com/paulorenovacao_/" target="_blank" rel="noopener noreferrer" class="social-btn" title="Paulo Renovação">P</a>
+          <a href="https://www.instagram.com/eltin_dos_cortes/" target="_blank" rel="noopener noreferrer" class="social-btn" title="Eltin dos Cortes">E</a>
+          <a href="https://wa.me/5533999282037" target="_blank" rel="noopener noreferrer" class="social-btn" title="WhatsApp">WA</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Horários</h4>
+        <div class="open-now">● Consulte disponibilidade</div>
+        <div class="hours-row"><span class="day">Segunda</span><span>08h – 20h</span></div>
+        <div class="hours-row"><span class="day">Terça</span><span>08h – 20h</span></div>
+        <div class="hours-row"><span class="day">Quarta</span><span>08h – 20h</span></div>
+        <div class="hours-row"><span class="day">Quinta</span><span>08h – 20h</span></div>
+        <div class="hours-row"><span class="day">Sexta</span><span>08h – 20h</span></div>
+        <div class="hours-row"><span class="day">Sábado</span><span>08h – 18h</span></div>
+        <div class="hours-row"><span class="day">Domingo</span><span>Fechado</span></div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><span class="ico" aria-hidden="true">📍</span> R. Antônio José Santana, Almenara – MG, 39900-000</li>
+          <li><span class="ico" aria-hidden="true">📞</span> (33) 99825-0865 / (33) 99831-6416</li>
+          <li><span class="ico" aria-hidden="true">📸</span> <a href="https://www.instagram.com/paulorenovacao_/" target="_blank" rel="noopener noreferrer" style="color:var(--muted);text-decoration:none;">@paulorenovacao_</a></li>
+          <li><span class="ico" aria-hidden="true">📸</span> <a href="https://www.instagram.com/eltin_dos_cortes/" target="_blank" rel="noopener noreferrer" style="color:var(--muted);text-decoration:none;">@eltin_dos_cortes</a></li>
+          <li><span class="ico" aria-hidden="true">💬</span> <a href="https://wa.me/5533999282037" target="_blank" rel="noopener noreferrer" style="color:var(--muted);text-decoration:none;">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Renovação Barber Shop · Almenara, MG</p>
+      <p>Paulo Renovação · Eltin dos Cortes</p>
+    </div>
+  </footer>
+
+  <!-- BOTÕES FLUTUANTES -->
+  <a href="#" class="schedule-float js-calendly" data-service="geral" aria-label="Agendar horário">📅</a>
+  <a href="https://wa.me/5533999282037?text=Olá!%20Tenho%20uma%20dúvida%20sobre%20a%20Renovação%20Barber%20Shop." class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp">💬</a>
+
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
